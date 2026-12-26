@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f0f0f" />
+    <meta name="description" content="A YouTube clone: browse trending videos, search, and keep your own likes, history and watch later list." />
+    <!-- YouTube refuses to play embeds that arrive without a referrer. -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>YouTube clone</title>
+    <!-- Sets the saved theme before first paint. A file, not inline, so the CSP can forbid inline scripts. -->
+    <script src="/theme-init.js"></script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
